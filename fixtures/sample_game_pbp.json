@@ -1,0 +1,357 @@
+{
+  "id": 2026020412,
+  "season": 20262027,
+  "gameType": 2,
+  "gameDate": "2026-12-21",
+  "venue": {
+    "default": "Rogers Place"
+  },
+  "startTimeUTC": "2026-12-22T02:00:00Z",
+  "gameState": "OFF",
+  "awayTeam": {
+    "id": 10,
+    "name": { "default": "Maple Leafs" },
+    "abbrev": "TOR",
+    "score": 3,
+    "sog": 31
+  },
+  "homeTeam": {
+    "id": 22,
+    "name": { "default": "Oilers" },
+    "abbrev": "EDM",
+    "score": 4,
+    "sog": 34
+  },
+  "periodDescriptor": {
+    "number": 4,
+    "periodType": "OT"
+  },
+  "clock": {
+    "timeRemaining": "01:47",
+    "secondsRemaining": 107,
+    "running": false,
+    "inIntermission": false
+  },
+  "gameOutcome": {
+    "lastPeriodType": "OT"
+  },
+  "rosterSpots": [
+    {
+      "teamId": 10,
+      "playerId": 8479318,
+      "firstName": { "default": "Auston" },
+      "lastName": { "default": "Matthews" },
+      "sweaterNumber": 34,
+      "positionCode": "C"
+    },
+    {
+      "teamId": 10,
+      "playerId": 8477939,
+      "firstName": { "default": "William" },
+      "lastName": { "default": "Nylander" },
+      "sweaterNumber": 88,
+      "positionCode": "R"
+    },
+    {
+      "teamId": 10,
+      "playerId": 8476853,
+      "firstName": { "default": "Morgan" },
+      "lastName": { "default": "Rielly" },
+      "sweaterNumber": 44,
+      "positionCode": "D"
+    },
+    {
+      "teamId": 10,
+      "playerId": 8475166,
+      "firstName": { "default": "John" },
+      "lastName": { "default": "Tavares" },
+      "sweaterNumber": 91,
+      "positionCode": "C"
+    },
+    {
+      "teamId": 10,
+      "playerId": 8479361,
+      "firstName": { "default": "Joseph" },
+      "lastName": { "default": "Woll" },
+      "sweaterNumber": 60,
+      "positionCode": "G"
+    },
+    {
+      "teamId": 22,
+      "playerId": 8478402,
+      "firstName": { "default": "Connor" },
+      "lastName": { "default": "McDavid" },
+      "sweaterNumber": 97,
+      "positionCode": "C"
+    },
+    {
+      "teamId": 22,
+      "playerId": 8477934,
+      "firstName": { "default": "Leon" },
+      "lastName": { "default": "Draisaitl" },
+      "sweaterNumber": 29,
+      "positionCode": "C"
+    },
+    {
+      "teamId": 22,
+      "playerId": 8480803,
+      "firstName": { "default": "Evan" },
+      "lastName": { "default": "Bouchard" },
+      "sweaterNumber": 2,
+      "positionCode": "D"
+    },
+    {
+      "teamId": 22,
+      "playerId": 8476454,
+      "firstName": { "default": "Ryan" },
+      "lastName": { "default": "Nugent-Hopkins" },
+      "sweaterNumber": 93,
+      "positionCode": "C"
+    },
+    {
+      "teamId": 22,
+      "playerId": 8479973,
+      "firstName": { "default": "Stuart" },
+      "lastName": { "default": "Skinner" },
+      "sweaterNumber": 74,
+      "positionCode": "G"
+    }
+  ],
+  "plays": [
+    {
+      "eventId": 10,
+      "sortOrder": 10,
+      "periodDescriptor": { "number": 1, "periodType": "REG" },
+      "timeInPeriod": "00:00",
+      "timeRemaining": "20:00",
+      "situationCode": "1551",
+      "typeCode": 520,
+      "typeDescKey": "period-start"
+    },
+    {
+      "eventId": 66,
+      "sortOrder": 42,
+      "periodDescriptor": { "number": 1, "periodType": "REG" },
+      "timeInPeriod": "06:18",
+      "timeRemaining": "13:42",
+      "situationCode": "1551",
+      "typeCode": 505,
+      "typeDescKey": "goal",
+      "details": {
+        "xCoord": 78,
+        "yCoord": -6,
+        "shotType": "wrist",
+        "eventOwnerTeamId": 10,
+        "scoringPlayerId": 8479318,
+        "scoringPlayerTotal": 21,
+        "assist1PlayerId": 8477939,
+        "assist1PlayerTotal": 24,
+        "goalieInNetId": 8479973,
+        "awayScore": 1,
+        "homeScore": 0
+      }
+    },
+    {
+      "eventId": 124,
+      "sortOrder": 98,
+      "periodDescriptor": { "number": 1, "periodType": "REG" },
+      "timeInPeriod": "14:52",
+      "timeRemaining": "05:08",
+      "situationCode": "1451",
+      "typeCode": 505,
+      "typeDescKey": "goal",
+      "details": {
+        "xCoord": -72,
+        "yCoord": 14,
+        "shotType": "slap",
+        "eventOwnerTeamId": 22,
+        "scoringPlayerId": 8477934,
+        "scoringPlayerTotal": 23,
+        "assist1PlayerId": 8478402,
+        "assist1PlayerTotal": 37,
+        "assist2PlayerId": 8480803,
+        "assist2PlayerTotal": 22,
+        "goalieInNetId": 8479361,
+        "awayScore": 1,
+        "homeScore": 1
+      }
+    },
+    {
+      "eventId": 160,
+      "sortOrder": 140,
+      "periodDescriptor": { "number": 1, "periodType": "REG" },
+      "timeInPeriod": "20:00",
+      "timeRemaining": "00:00",
+      "situationCode": "1551",
+      "typeCode": 521,
+      "typeDescKey": "period-end"
+    },
+    {
+      "eventId": 215,
+      "sortOrder": 215,
+      "periodDescriptor": { "number": 2, "periodType": "REG" },
+      "timeInPeriod": "08:34",
+      "timeRemaining": "11:26",
+      "situationCode": "1451",
+      "typeCode": 505,
+      "typeDescKey": "goal",
+      "details": {
+        "xCoord": -81,
+        "yCoord": 2,
+        "shotType": "backhand",
+        "eventOwnerTeamId": 10,
+        "scoringPlayerId": 8477939,
+        "scoringPlayerTotal": 19,
+        "goalieInNetId": 8479973,
+        "awayScore": 2,
+        "homeScore": 1
+      }
+    },
+    {
+      "eventId": 274,
+      "sortOrder": 280,
+      "periodDescriptor": { "number": 2, "periodType": "REG" },
+      "timeInPeriod": "17:09",
+      "timeRemaining": "02:51",
+      "situationCode": "1551",
+      "typeCode": 505,
+      "typeDescKey": "goal",
+      "details": {
+        "xCoord": 74,
+        "yCoord": -11,
+        "shotType": "snap",
+        "eventOwnerTeamId": 22,
+        "scoringPlayerId": 8476454,
+        "scoringPlayerTotal": 11,
+        "assist1PlayerId": 8478402,
+        "assist1PlayerTotal": 38,
+        "goalieInNetId": 8479361,
+        "awayScore": 2,
+        "homeScore": 2
+      }
+    },
+    {
+      "eventId": 310,
+      "sortOrder": 310,
+      "periodDescriptor": { "number": 2, "periodType": "REG" },
+      "timeInPeriod": "20:00",
+      "timeRemaining": "00:00",
+      "situationCode": "1551",
+      "typeCode": 521,
+      "typeDescKey": "period-end"
+    },
+    {
+      "eventId": 365,
+      "sortOrder": 365,
+      "periodDescriptor": { "number": 3, "periodType": "REG" },
+      "timeInPeriod": "09:45",
+      "timeRemaining": "10:15",
+      "situationCode": "1541",
+      "typeCode": 505,
+      "typeDescKey": "goal",
+      "details": {
+        "xCoord": 84,
+        "yCoord": 3,
+        "shotType": "tip-in",
+        "eventOwnerTeamId": 10,
+        "scoringPlayerId": 8475166,
+        "scoringPlayerTotal": 14,
+        "assist1PlayerId": 8479318,
+        "assist1PlayerTotal": 16,
+        "assist2PlayerId": 8476853,
+        "assist2PlayerTotal": 19,
+        "goalieInNetId": 8479973,
+        "awayScore": 3,
+        "homeScore": 2
+      }
+    },
+    {
+      "eventId": 412,
+      "sortOrder": 412,
+      "periodDescriptor": { "number": 3, "periodType": "REG" },
+      "timeInPeriod": "18:54",
+      "timeRemaining": "01:06",
+      "situationCode": "1560",
+      "typeCode": 505,
+      "typeDescKey": "goal",
+      "details": {
+        "xCoord": -79,
+        "yCoord": -5,
+        "shotType": "wrist",
+        "eventOwnerTeamId": 22,
+        "scoringPlayerId": 8478402,
+        "scoringPlayerTotal": 18,
+        "assist1PlayerId": 8477934,
+        "assist1PlayerTotal": 27,
+        "assist2PlayerId": 8480803,
+        "assist2PlayerTotal": 23,
+        "goalieInNetId": 8479361,
+        "awayScore": 3,
+        "homeScore": 3
+      }
+    },
+    {
+      "eventId": 440,
+      "sortOrder": 440,
+      "periodDescriptor": { "number": 3, "periodType": "REG" },
+      "timeInPeriod": "20:00",
+      "timeRemaining": "00:00",
+      "situationCode": "1551",
+      "typeCode": 521,
+      "typeDescKey": "period-end"
+    },
+    {
+      "eventId": 450,
+      "sortOrder": 450,
+      "periodDescriptor": { "number": 4, "periodType": "OT" },
+      "timeInPeriod": "00:00",
+      "timeRemaining": "05:00",
+      "situationCode": "1331",
+      "typeCode": 520,
+      "typeDescKey": "period-start"
+    },
+    {
+      "eventId": 488,
+      "sortOrder": 488,
+      "periodDescriptor": { "number": 4, "periodType": "OT" },
+      "timeInPeriod": "03:13",
+      "timeRemaining": "01:47",
+      "situationCode": "1331",
+      "typeCode": 505,
+      "typeDescKey": "goal",
+      "details": {
+        "xCoord": -85,
+        "yCoord": 1,
+        "shotType": "backhand",
+        "eventOwnerTeamId": 22,
+        "scoringPlayerId": 8478402,
+        "scoringPlayerTotal": 19,
+        "assist1PlayerId": 8477934,
+        "assist1PlayerTotal": 28,
+        "goalieInNetId": 8479361,
+        "awayScore": 3,
+        "homeScore": 4
+      }
+    },
+    {
+      "eventId": 490,
+      "sortOrder": 490,
+      "periodDescriptor": { "number": 4, "periodType": "OT" },
+      "timeInPeriod": "03:13",
+      "timeRemaining": "01:47",
+      "situationCode": "1331",
+      "typeCode": 521,
+      "typeDescKey": "period-end"
+    },
+    {
+      "eventId": 491,
+      "sortOrder": 491,
+      "periodDescriptor": { "number": 4, "periodType": "OT" },
+      "timeInPeriod": "03:13",
+      "timeRemaining": "01:47",
+      "situationCode": "1331",
+      "typeCode": 524,
+      "typeDescKey": "game-end"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[Unit]
+Description=NHL IRC Hockey Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nhlbot
+Group=nhlbot
+WorkingDirectory=/opt/nhl-irc-bot
+EnvironmentFile=-/opt/nhl-irc-bot/.env
+ExecStart=/opt/nhl-irc-bot/.venv/bin/python /opt/nhl-irc-bot/bot.py
+Restart=on-failure
+RestartSec=10
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/nhl-irc-bot/data
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,62 @@
+# =============================================================================
+# NHL IRC Hockey Bot — Example TOML Configuration
+# Copy to `config.toml` and customize for your IRC network.
+# Any setting here can also be overridden via environment variables or `.env`.
+# =============================================================================
+
+[irc]
+server = "irc.libera.chat"
+port = 6697
+tls = true
+tls_verify = true
+nick = "nhlbot"
+username = "nhlbot"
+realname = "NHL Hockey Live Bot"
+server_password = ""
+
+# Authentication method: "none", "sasl" (recommended), or "nickserv"
+auth_method = "none"
+sasl_username = ""
+sasl_password = ""
+nickserv_password = ""
+
+channels = ["#hockey"]
+# Optional channel keys:
+# [irc.channel_keys]
+# "#private-hockey" = "secret-key"
+
+auto_rejoin_on_kick = true
+reconnect_min_delay = 5.0
+reconnect_max_delay = 120.0
+ping_interval = 90.0
+ping_timeout = 45.0
+rate_limit_messages_per_sec = 0.8
+rate_limit_burst = 4
+quit_message = "NHL Bot shutting down"
+
+[monitor]
+# Empty list tracks ALL NHL games. Example filter: ["TOR", "EDM", "WSH"]
+tracked_teams = []
+# Empty list announces in all joined channels
+announce_channels = []
+# Hourly schedule refresh (seconds)
+schedule_poll_interval = 3600
+# Live play-by-play polling interval (15-30 seconds recommended)
+live_poll_interval = 20
+# Begin active polling this many seconds before scheduled puck drop
+pregame_window_seconds = 600
+# Maximum sleep duration between idle checks
+idle_max_sleep_seconds = 1800
+# If false, already-finished games discovered on first startup are seeded silently
+announce_missed_on_startup = false
+
+[bot]
+command_prefix = "!"
+timezone = "America/Regina"
+use_colors = true
+command_cooldown_seconds = 5.0
+user_cooldown_seconds = 3.0
+state_db_path = "data/nhl_bot_state.db"
+http_timeout_seconds = 15.0
+http_max_retries = 4
+log_level = "INFO"

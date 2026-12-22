@@ -1,0 +1,55 @@
+{
+  "id": 2026020412,
+  "season": 20262027,
+  "gameType": 2,
+  "gameState": "OFF",
+  "awayTeam": {
+    "id": 10,
+    "abbrev": "TOR",
+    "score": 3,
+    "sog": 31
+  },
+  "homeTeam": {
+    "id": 22,
+    "abbrev": "EDM",
+    "score": 4,
+    "sog": 34
+  },
+  "gameOutcome": {
+    "lastPeriodType": "OT"
+  },
+  "playerByGameStats": {
+    "awayTeam": {
+      "forwards": [],
+      "defense": [],
+      "goalies": [
+        {
+          "playerId": 8479361,
+          "name": { "default": "J. Woll" },
+          "starter": true,
+          "decision": "O",
+          "saveShotsAgainst": "30/34",
+          "saves": 30,
+          "shotsAgainst": 34,
+          "toi": "63:13"
+        }
+      ]
+    },
+    "homeTeam": {
+      "forwards": [],
+      "defense": [],
+      "goalies": [
+        {
+          "playerId": 8479973,
+          "name": { "default": "S. Skinner" },
+          "starter": true,
+          "decision": "W",
+          "saveShotsAgainst": "28/31",
+          "saves": 28,
+          "shotsAgainst": 31,
+          "toi": "62:07"
+        }
+      ]
+    }
+  }
+}

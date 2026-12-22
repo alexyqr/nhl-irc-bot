@@ -1,0 +1,18 @@
+services:
+  nhl-irc-bot:
+    build: .
+    container_name: nhl-irc-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      BOT_STATE_DB_PATH: /app/data/nhl_bot_state.db
+    volumes:
+      - ./data:/app/data
+      # Uncomment below to mount a TOML config file instead of (or in addition to) .env:
+      # - ./config.toml:/app/config.toml:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
